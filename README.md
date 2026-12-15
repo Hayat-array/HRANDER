@@ -1,22 +1,25 @@
-<h1 align="center">Hi 👋, I'm Hayat Ali</h1>
-<h3 align="center">Full-Stack Developer | AI/ML Enthusiast</h3>
+# Hayat Ali
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Passionate%20Coder%20%7C%20MERN%20Stack%20Dev%20%7C%20AI%20Explorer;Always%20Learning%20and%20Building..." />
-</p>
+B.Tech Computer Science student exploring **Python, C++, AI/ML, Generative AI, retrieval-augmented generation (RAG)**, and practical full-stack AI projects.
 
----
+## Main GitHub profile
 
-## 🚀 About Me
-- 🎓 I`m currently pursuing my *Bachelor's in Computer Science Engineering*
-- 💡 Exploring Generative AI and building innovative full-stack projects  
-- 🧠 Always learning something new every day!
+My primary development profile is **[Hayat-array](https://github.com/Hayat-array)**.
 
----
+## Selected work
 
-## 🛠 Tech Stack
+- [DocMind](https://github.com/Hayat-array/DocMind) — PDF question answering using retrieval and an LLM.
+- [DataPilot-AI](https://github.com/Hayat-array/DataPilot-AI) — Python backend foundations for AI-powered data analysis.
+- [NeuroGuardAI](https://github.com/Hayat-array/NeuroGuardAI) — neuro-related AI project.
+- [DSA](https://github.com/Hayat-array/DSA) — data structures and algorithms study material.
 
-<p align="left">
- <img src="https://skillicons.dev/icons?i=tailwind,js,git,github,vscode,c,cpp,html,css,php,mysql,jquery,bootstrap,nodejs,react,nextjs,python,mongodb" />
+## Languages and tools
 
+Python, C++, JavaScript, Flask, React/Next.js, Git, GitHub, MongoDB and SQL.
 
+## Links
+
+- [GitHub](https://github.com/Hayat-array)
+- [Portfolio](https://codewithhsquare.vercel.app/)
+
+> This repository contains profile documentation; the software projects and their setup instructions are located in their individual repositories.
